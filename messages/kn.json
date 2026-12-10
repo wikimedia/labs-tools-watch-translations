@@ -2,6 +2,7 @@
 	"@metadata": {
 		"authors": [
 			"AVSmalnad77",
+			"Srf123",
 			"ಮಲ್ನಾಡಾಚ್ ಕೊಂಕ್ಣೊ"
 		]
 	},
@@ -12,7 +13,7 @@
 	"select-language": "ಭಾಷೆ ಆಯ್ಕೆಮಾಡಿ",
 	"confirm": "ಧೃಡಪಡಿಸು",
 	"add": "ಸೇರಿಸು",
-	"cancel": "ರದ್ದು ಮಾಡು",
+	"cancel": "ರದ್ದುಮಾಡಿ",
 	"delete": "ಅಳಿಸು",
 	"preferences": "ಪ್ರಾಶಸ್ತ್ಯಗಳು",
 	"submit": "ಸಲ್ಲಿಸಿ",
